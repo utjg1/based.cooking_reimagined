@@ -1,0 +1,2 @@
+# Enforcing lf for all commits
+* text=auto eol=lf

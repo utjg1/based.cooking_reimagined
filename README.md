@@ -6,7 +6,7 @@ This is a simple cooking website where users can submit recipes.
 There are no ads, trackers or cookies (unless recipes thereof).
 
 This is a fork of the original [https://based.cooking](https://based.cooking) except with new management and a slightly different goal of being more personal to me, utjg.
-The orignal repo can be found [here](https://github.com/lukesmithxyz/based.cooking).
+The original repo can be found [here](https://github.com/lukesmithxyz/based.cooking).
 
 According to the original repo, this site is compiled and organized with Hugo, using [this very simple theme](https://github.com/lukesmithxyz/lugo).
 
@@ -23,12 +23,19 @@ According to the original repo, this site is compiled and organized with Hugo, u
 - Model submission files after [example.md](example.md). Put them in `content/`.
 - File names should be the name of the dish with words separated by hyphens
   (`-`). Not underscores, and definitely not spaces.
-- Recipe should not be gimicky, that is, not on of those recipes made for posting on social media and not for eating.
+- Have the recipe submitted be one you have made yourself at least once.
+- Recipe should not be gimicky, that is, not on of those recipes made forposting
+  on social media and not for eating.
 - Don't include salt and pepper and other ubiquitous things in the ingredients
   list if they do not need to be mentioned.
-- Don't include an image unless you took it yourself. Please put in a small amount of effort for lighting, plating, and other presentation necessities.
-- The file needs to be `\n` terminated in unix-fashion (if you're on Linux you
-  don't need to care, it should be automatic).
+- Don't include an image unless you took it yourself. Please put in a small
+  amount of effort for lighting, plating, and other presentation necessities
+  to make the dish look appealing.
+- Please no recipes copied from or written directly by AI. I do not mind if you
+  use AI to help you create pull requests or process your files or even if an AI was
+  the original creator of the recipe you are submitting. All I care is that you
+  wrote the words in the recipe with your own two hands.
+- The recipe you are submitting be one you feel is of quality.
 
 You may include a json file with your personal links/donation addresses in
 `data/authors/your-name.json`. See mine (`data/authors/utjg.json`) for a
