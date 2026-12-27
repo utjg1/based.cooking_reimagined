@@ -1,5 +1,5 @@
 ---
-title: "🍲 Based Cooking 🍳"
+title: "🛹 Based Cooking ✨Reimagined✨ 🛹"
 description: 'The fast-loading recipe site with cooking only and no ads.'
 layout: single
 ---
@@ -70,16 +70,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
 ## About this site
 
-Founded to provide a simple online cookbook without ads and obese web design.
-See the story of this site unfold in three videos:
-
-- [A Demonstration of Modern Web Bloat](https://odysee.com/@Luke:7/a-demonstration-of-modern-web-bloat:f)
-- [The War Against Web Bloat Continues...](https://odysee.com/@Luke:7/the-war-against-web-bloat-continues...:a)
-- [SoyDevs DESTROYED Epic Style by Based Cooking!](https://odysee.com/@Luke:7/soydevs-destroyed-epic-style-by-based:6)
+This is a website meant to be a version of [based.cooking](https://based.cooking/) that consists of recipes me and other people around me have made and want to share.
+I always admired the way the way the website was formatted but I wanted to be able to vet the recipes. There have also been times where few updates or pull requests were added to the website and I wanted more control over the approval process.
 
 ## It's easy to contribute!
 
-New recipes can be submitted [on Github](https://github.com/lukesmithxyz/based.cooking).
+New recipes can be submitted [on Github](https://github.com/utjg1/based.cooking_reimagined).
 We are funded by you only, not 20MB of ads or privacy-violating trackers per page.
 
 {{< crypto >}}
+
+This site's format comes from the original [based.cooking](https://based.cooking).
+If you want to support its creator, check it out there.

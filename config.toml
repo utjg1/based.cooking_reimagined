@@ -1,6 +1,6 @@
-baseURL = 'https://based.cooking/'
+baseURL = 'https://based.cooking_reimagined/'
 languageCode = 'en-us'
-title = 'Based Cooking'
+title = 'Based Cooking Reimagined'
 theme = 'lugo'
 
 [params]
