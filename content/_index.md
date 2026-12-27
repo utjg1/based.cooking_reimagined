@@ -1,10 +1,10 @@
 ---
-title: "🛹 Based Cooking ✨Reimagined✨ 🛹"
-description: 'The fast-loading recipe site with cooking only and no ads.'
+title: "🔪 Based Cooking ✨Reimagined✨ 🥣"
+description: 'The fast-loading recipe site.'
 layout: single
 ---
 
-## What do you want to cook?
+## Recipe Search
 
 <div class="search js-only">
   <input type="text" id="search" placeholder="Search ALL Recipes...">
@@ -70,15 +70,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
 ## About this site
 
-This is a website meant to be a version of [based.cooking](https://based.cooking/) that consists of recipes me and other people around me have made and want to share.
-I always admired the way the way the website was formatted but I wanted to be able to vet the recipes. There have also been times where few updates or pull requests were added to the website and I wanted more control over the approval process.
+This is a website that is a version of [based.cooking](https://based.cooking/) which consists of
+recipes me and other people around me have made and want to share.
+I always admired the way the way the orignal was formatted but I wanted to be able to vet the
+recipes. There have also been times where very few updates or pull requests were merged to the website
+and I wanted more control over the approval process.
 
 ## It's easy to contribute!
 
 New recipes can be submitted [on Github](https://github.com/utjg1/based.cooking_reimagined).
-We are funded by you only, not 20MB of ads or privacy-violating trackers per page.
+Fundings for hosting this website come out of my own pocket or contributions.
 
 {{< crypto >}}
 
-This site's format comes from the original [based.cooking](https://based.cooking).
+This site's original format comes from the site this repo was forked from: [based.cooking](https://based.cooking).
 If you want to support its creator, check it out there.
