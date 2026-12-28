@@ -1,25 +1,55 @@
+:root {
+	--night: #060b14 ;      /* color of edges and bottom */
+	--dusk: #12233d ;       /* color between the fog and the edges */
+	--fog: #264a78 ;        /* color of glow in the middle */
+	--text: #e3e9f2 ;
+	--heading: #a3c3ee ;
+	--link: #8dbcff ;
+	--visited: #b6bbde ;
+	--hover: #ffffff ;
+	--code: #a5e0dc ;
+	--line: #4a6c9b ;
+	--field: #0b1628 ;      /* search box */
+	--muted: #93a9c9 ;
+	color-scheme: dark ;
+}
+
+html {
+	background: var(--night) ;
+}
+
+/* Aura in the middle */
+body::before {
+	content: "" ;
+	position: fixed ;
+	inset: 0 ;
+	z-index: -1 ;
+	background:
+		linear-gradient(transparent 55%, var(--night)),
+		radial-gradient(ellipse 60% 75% at 50% 35%, var(--fog), var(--dusk) 60%, var(--night)) ;
+}
+
 body {
-	background: #151515 ;
-	color: navajowhite ;
+	color: var(--text) ;
 	max-width: 850px ;
 	margin: auto ;
 	padding: 0 16px ;
 	margin-bottom: 500px ;
-	scrollbar-color: gray #151515;
+	scrollbar-color: var(--line) var(--night) ;
 	font-family: sans-serif ;
 }
 
 ::-webkit-scrollbar {
 	width: .66vw;
-	background-color: #151515;
+	background-color: var(--night) ;
 }
 ::-webkit-scrollbar-thumb {
-	background-color: gray;
+	background-color: var(--line) ;
 	border-radius: 5px;
 }
 
 a {
-	color: gold ;
+	color: var(--link) ;
 	text-decoration: none ;
 }
 
@@ -38,27 +68,30 @@ a {
 }
 
 a:visited {
-	color: darkgoldenrod ;
+	color: var(--visited) ;
 }
 
 a:hover {
-	color: beige ;
+	color: var(--hover) ;
 	text-decoration: underline;
 }
 
 h1 {
+	color: var(--text) ;
+	border-color: var(--line) ;
 	border-style: solid ;
 	border-width: 0px 0px 2px 0px ;
 	text-align: center ;
 }
 
 h2 {
-	color: tomato ;
+	color: var(--heading) ;
 	text-align: center ;
 }
 
 footer {
 	text-align: center ;
+	border-color: var(--line) ;
 	border-style: solid ;
 	border-width: 2px 0px 0px 0px ;
 	padding: 1em ;
@@ -73,7 +106,7 @@ img {
 
 code {
 	overflow-wrap: break-word ;
-	color: lime ;
+	color: var(--code) ;
 }
 
 .taglist {
@@ -107,7 +140,12 @@ img[alt="XMR Logo"] {
 
 	body {
 		margin: 0;
+		color: black ;
 	}
+
+	h1, h2 { color: black ; }
+
+	body::before { display: none ; }
 
 
 }
@@ -139,11 +177,20 @@ img[alt="XMR Logo"] {
 
 input#search {
   all: unset;
-  background: #222;
-  color: #fff;
+  background: var(--field);
+  color: var(--text);
+  border: 1px solid var(--line);
+  box-sizing: border-box;
   padding: 0.7rem 1rem;
   border-radius: 5px;
   width: 100%;
+}
+
+input#search::placeholder {
+  color: var(--muted);
+}
+input#search:focus {
+  border-color: var(--link);
 }
 
 .search {
@@ -161,12 +208,12 @@ button#clear-search {
   top: 5px;
   height: 30px;
   width: 30px;
-  color: #888;
+  color: var(--muted);
   cursor: pointer;
   transition: color 180ms ease-in-out;
 }
 button#clear-search:hover {
-  color: #eee;
+  color: var(--hover);
 }
 
 

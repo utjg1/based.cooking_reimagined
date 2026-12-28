@@ -45,9 +45,3 @@ If you are new to baking bread, please start at Bread Basics. Otherwise, feel fr
 8. Score bread, place in hot dutch oven with lid on, and return to dutch oven to oven, dropping temp to 450℉. Bake 30 min.
 9. Remove lid from dutch oven and bake at 400℉ for 10 min or until crust is golden brown.
 10. Remove from oven and let cool.
-
-# Bread Basics
-
-Bread making is mostly based around patience. Most new bakers go in a very specific time frame in mind, but if even one of these steps goes wrong, you will end up with something that is no fun to eat.
-
-## Yeast
