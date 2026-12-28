@@ -1,5 +1,5 @@
 ---
-title: Sourdough 75%
+title: Sourdough 75% Hydration
 tags: ['bread', 'sourdough', 'fasting']
 date: 2026-12-27
 author: "utjg"
