@@ -9,8 +9,6 @@ Recipe for 75% hydration sourdough bread.
 
 If you are new to baking bread, please start at Bread Basics. Otherwise, feel free to ignore that section.
 
-![cooked sweet pototo fries in pan](/pix/sweet-potato-fries.webp)
-
 - ⏲️ Active prep time: 20 min
 - ⏲️ Passive prep time: 6 to 48 hours
 - 🍳 Cook time: 40 min

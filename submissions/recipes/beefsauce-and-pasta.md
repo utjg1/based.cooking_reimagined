@@ -9,8 +9,6 @@ Basic recipe for Beefsauce and Pasta. Pasta type is up for preference.
 
 Based on the way I cook it to get rid of ingredients. Feel free to adjust ingredients if you prefer a different pasta to sauce ratio or don't like mushrooms.
 
-![cooked sweet pototo fries in pan](/pix/sweet-potato-fries.webp)
-
 - ⏲️ Prep time: 10 min
 - 🍳 Cook time: 25 min
 - 🍽️ Servings: 8
