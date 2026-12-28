@@ -231,6 +231,7 @@ button#clear-search:hover {
 #tag_australian:before { content: "🇦🇺" ;}
 #tag_austrian:before { content: "🇦🇹" ;}
 #tag_bacon:before { content: "🥓" ; }
+#tag_basic:before { content: "🟢" ; }
 #tag_beans:before { content: "🫘" ; }
 #tag_beef:before { content: "🐄" ; }
 #tag_belgian:before { content: "🇧🇪" ; }
@@ -241,6 +242,7 @@ button#clear-search:hover {
 #tag_cake:before { content: "🍰" ; }
 #tag_cheese:before { content: "🧀" ; }
 #tag_chicken:before { content: "🐔" ;}
+#tag_chickpeas:before { content: "🧆" ;}
 #tag_chinese:before { content: "🐉" ; }
 #tag_chocolate:before { content: "🍫" ; }
 #tag_christmas:before { content: "🎄" ; }
@@ -276,6 +278,7 @@ button#clear-search:hover {
 #tag_mexican:before { content: "🇲🇽" ; }
 #tag_milk:before { content: "🥛" ; }
 #tag_mushrooms:before { content: "🍄" ;}
+#tag_onions:before { content: "🧅" ;}
 #tag_pancake:before { content: "🥞" ; }
 #tag_pasta:before { content: "🍝" ;}
 #tag_pastry:before { content: "🧁" ;}
@@ -303,6 +306,7 @@ button#clear-search:hover {
 #tag_spread:before { content: "🧈" ; }
 #tag_steak:before { content: "🥩" ; }
 #tag_stew:before { content: "🍲" ; }
+#tag_supper:before { content: "🍽️" ; }
 #tag_swedish:before { content: "🇸🇪" ; }
 #tag_sweet:before { content: "🍯" ; }
 #tag_swiss:before { content: "🇨🇭" ; }
