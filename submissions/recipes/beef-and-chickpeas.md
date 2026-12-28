@@ -21,7 +21,7 @@ Extremely basic recipe for a staple meal of mine: Beef and Chickpeas
 
 ## Directions
 
-1. Cook rice in method of your choice (rice cooker, pot, etc)
+1. Cook rice in method of your choice (rice cooker, pot, etc).
 2. Panfry ground beef. Season with salt and any other beef seasonings you wish.
 3. Once beef is cooked, add chickpeas and heat through.
 4. Serve bowl of rice and top with beef mixture.
