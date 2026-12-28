@@ -48,6 +48,6 @@ If you are new to baking bread, please start at Bread Basics. Otherwise, feel fr
 
 # Bread Basics
 
-Bread making is mostly based around patience. Most new bakers go in a very specific time frame in mind, but if even one of these steps goes wrong, you will end up with something that is no fun to eat.
+Bread making is mostly based around patience. You can move on in the process when your dough lets you know you are ready to move on. If it isn't ready, or you missed it's timewindow, you will need to restart if you want a good loaf.
 
 ## Yeast
