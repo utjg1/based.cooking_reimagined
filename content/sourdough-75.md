@@ -1,6 +1,6 @@
 ---
 title: Sourdough 75%
-tags: ['beef', 'soup', 'german']
+tags: ['bread', 'sourdough', 'fasting']
 date: 2026-12-27
 author: "utjg"
 ---
