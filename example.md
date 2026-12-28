@@ -23,6 +23,20 @@ You may also include prep/cook time and the number of servings as below:
 - List amounts if necessary.
 - Put (optional) at the end of optional ingredients
 
+## Equipment
+
+- Treat this similarly as ingredients
+- with no necessary order.
+- Most chefs should be
+- expected to have pots, pans, knives,
+- etc so don't mention common equipment.
+- If you know this recipe requires
+- some kind of strange
+- equipment, such as a sous vide,
+- mention it in this list. If
+- you have none to list, feel free
+- to remove this section entirely.
+
 ## Directions
 
 1. Now using an ordered list,
