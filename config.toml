@@ -13,3 +13,23 @@ theme = 'lugo'
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+
+[[module.mounts]]
+  source = "content"
+  target = "content"
+[[module.mounts]]
+  source = "submissions/recipes"
+  target = "content"
+[[module.mounts]]
+  source = "submissions/authors"
+  target = "data/authors"
+[[module.mounts]]
+  source = "static"
+  target = "static"
+[[module.mounts]]
+  source = "submissions/pictures"
+  target = "static/pictures"
+[[module.mounts]]
+  source = "assets"
+  target = "static/icons"
+  files = ["*.svg"]

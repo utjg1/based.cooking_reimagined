@@ -20,7 +20,7 @@ According to the original repo, this site is compiled and organized with Hugo, u
 
 ## Rules for submission
 
-- Model submission files after [example.md](example.md). Put them in `content/`.
+- Model submission files after [example.md](example.md). Put them in `submissions/recipes/`.
 - File names should be the name of the dish with words separated by hyphens
   (`-`). Not underscores, and definitely not spaces.
 - Have the recipe submitted be one you have made yourself at least once.
@@ -38,7 +38,7 @@ According to the original repo, this site is compiled and organized with Hugo, u
 - The recipe you are submitting be one you feel is of quality.
 
 You may include a json file with your personal links/donation addresses in
-`data/authors/your-name.json`. See mine (`data/authors/utjg.json`) for a
+`submissions/authors/your-name.json`. See mine (`submissions/authors/utjg.json`) for a
 model. You can include: `website`, `donate` (general donation link), `email` or
 crypto addresses as `btc`, `xmr` and `eth`.
 
@@ -51,7 +51,7 @@ If it includes dairy but no milk, include the `cheesefare` tag.
 
 ### Images
 
-Images are stored in `/pictures`.
+Images are stored in `submissions/pictures/`.
 
 Each recipe can have a title image at the top and perhaps several instructional
 images if necessary.
@@ -61,13 +61,13 @@ of the actual dish created. If you make an existing recipe, you may add an image
 
 Images should be in `.webp` format and with as small file size as possible. If
 you submit an image for say, `chicken-parmesan.md`, it should be added as
-`pictures/chicken-parmesan.webp`.
+`submissions/pictures/chicken-parmesan.webp`.
 
 If you would like to add additional directional images,
-they should be numbered with two digits like: `pictures/chicken-parmesan-01.webp`, etc.
+they should be numbered with two digits like: `submissions/pictures/chicken-parmesan-01.webp`, etc.
 
-Note also that images should have links beginning with a slash in this use
-case, i.e. `/pictures/...`.
+In the recipe itself, leave out `submissions` and start the link with a slash,
+i.e. `/pictures/...`.
 
 ## License
 
