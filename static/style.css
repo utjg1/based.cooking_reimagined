@@ -145,6 +145,8 @@ img[alt="XMR Logo"] {
 
 	h1, h2 { color: black ; }
 
+	html { background: white ; }
+
 	body::before { display: none ; }
 
 
