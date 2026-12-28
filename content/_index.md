@@ -79,9 +79,7 @@ and I wanted more control over the approval process.
 ## It's easy to contribute!
 
 New recipes can be submitted [on Github](https://github.com/utjg1/based.cooking_reimagined).
-Fundings for hosting this website come out of my own pocket or contributions.
-
-{{< crypto >}}
+Fundings for hosting this website come out of my own pocket or contributions. Feel free to donate to me on [on Ko-fi](https://ko-fi.com/utjg1).
 
 This site's original format comes from the site this repo was forked from: [based.cooking](https://based.cooking).
-If you want to support its creator, check it out there.
+If you want to support its creator, check out their donation section on the site.

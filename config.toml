@@ -29,7 +29,3 @@ theme = 'lugo'
 [[module.mounts]]
   source = "submissions/pictures"
   target = "static/pictures"
-[[module.mounts]]
-  source = "assets"
-  target = "static/icons"
-  files = ["*.svg"]
