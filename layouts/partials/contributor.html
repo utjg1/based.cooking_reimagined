@@ -11,7 +11,6 @@
 {{- with $author.btc }}<li>Bitcoin: <code>{{ . }}</code></li>{{ end -}}
 {{- with $author.eth }}<li>Ether: <code>{{ . }}</code></li>{{ end -}}
 {{- if $author.donate }}
-{{- if $author.donate }}
 <li><a href="{{ $author.donate }}">Donate/Tip</a></li>
 {{- end -}}
 </ul>
