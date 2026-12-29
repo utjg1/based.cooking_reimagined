@@ -15,7 +15,6 @@
 	<meta charset="utf-8">
 </head>
 <body>
-{{ if .Site.Menus.main }}{{ partial "nav.html" . }}{{ end -}}
 <main>
 <header>
 <h1>{{ if eq .Kind "term" }}{{ partial "tag-emoji.html" .Title }}{{ end }}{{ block "title" . }}{{ end }}</h1>

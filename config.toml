@@ -2,13 +2,20 @@ baseURL = 'https://based-cooking-reimagined.utjg1.workers.dev/'
 locale = 'en-us'
 title = 'Based Cooking Reimagined'
 
+[taxonomies]
+  tag = "tags"
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html"]
+  taxonomy = ["html"]
+  term = ["html"]
+
 [params]
   favicon = "/favicon.svg"
   indexarticles = 12
   taglist = true
   relatedtext = "Tags"
-  authorsinlist = true
-  nextprev = true
   showrss = true
 
 [markup]
