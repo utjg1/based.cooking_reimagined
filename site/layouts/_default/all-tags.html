@@ -1,0 +1,6 @@
+{{ define "title" }}{{ .Title | title }}{{ end }}
+{{ define "main" }}
+<ul class="articlelist">
+{{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ partial "tag-emoji.html" .Title }}{{ .Title | title }}</a></li>
+{{ end }}</ul>
+{{ end }}
