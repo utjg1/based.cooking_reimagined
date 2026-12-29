@@ -12,7 +12,7 @@ theme = 'lugo'
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
-      unsafe = true
+      unsafe = false
 
 [[module.mounts]]
   source = "content"
