@@ -3,12 +3,12 @@
 [https://based-cooking-reimagined.utjg1.workers.dev](https://based-cooking-reimagined.utjg1.workers.dev)
 
 This is a simple cooking website where users can submit recipes.
-There are no ads, trackers or cookies (unless recipes thereof).
+There are no ads, trackers or cookies.
 
 This is a fork of the original [https://based.cooking](https://based.cooking) except with new management and a slightly different goal of being more personal to me, utjg.
 The original repo can be found [here](https://github.com/lukesmithxyz/based.cooking).
 
-This site is built with Hugo, using [my fork](https://github.com/utjg1/lugo_reimagined) of [Luke Smith's Lugo theme](https://github.com/lukesmithxyz/lugo). The theme is a submodule of this repo, so if you are planning on running a server of this, you will need to make sure you grab the submodules. If you are just contributing recipes, don't worry about this.
+This site is built with Hugo, using [Luke Smith's Lugo theme](https://github.com/lukesmithxyz/lugo). The theme was integrated into the repo with a subtree for specialized changes.
 
 ## Ways to contribute
 
@@ -71,7 +71,7 @@ i.e. `/pictures/...`.
 
 ## License
 
-This website and all its content is in the public domain.
+This website and all its content is in the public domain, except for the parts of the layout that come from Luke Smith's Lugo theme, which has no stated licence.
 By submitting text or images or anything else to this repository,
 you waive any pretense of ownership to it,
 although you are welcome and recommended to give yourself credit
