@@ -5,6 +5,8 @@
 This is a simple cooking website where users can submit recipes.
 There are no ads, trackers or cookies.
 
+## History
+
 This is a fork of the original [https://based.cooking](https://based.cooking) except with new management and a slightly different goal of being more personal to me, utjg.
 The original repo can be found [here](https://github.com/lukesmithxyz/based.cooking).
 
@@ -24,7 +26,7 @@ This site is built with Hugo, using [Luke Smith's Lugo theme](https://github.com
 - File names should be the name of the dish with words separated by hyphens
   (`-`). Not underscores, and definitely not spaces.
 - Have the recipe submitted be one you have made yourself at least once.
-- Recipe should not be gimicky, that is, not on of those recipes made forposting
+- Recipe should not be gimmicky, that is, not one of those recipes made for posting
   on social media and not for eating.
 - Don't include salt and pepper and other ubiquitous things in the ingredients
   list if they do not need to be mentioned.
@@ -32,22 +34,16 @@ This site is built with Hugo, using [Luke Smith's Lugo theme](https://github.com
   amount of effort for lighting, plating, and other presentation necessities
   to make the dish look appealing.
 - Please no recipes copied from or written directly by AI. I do not mind if you
-  use AI to help you create pull requests or process your files or even if an AI was
+  use AI to help you create pull requests, or process your files, or even if an AI was
   the original creator of the recipe you are submitting. All I care is that you
   wrote the words in the recipe with your own two hands.
-- The recipe you are submitting be one you feel is of quality.
-
-You may include a json file with your personal links/donation addresses in
-`submissions/authors/your-name.json`. See mine (`submissions/authors/utjg.json`) for a
-model. You can include: `website`, `donate` (general donation link), `email` or
-crypto addresses as `btc`, `xmr` and `eth`.
+- The recipe you are submitting should be one you feel is of quality. Simple recipes are fine as long as you believe it is a good recipe.
 
 ### Tags
 
-Remember to add tags to your recipe, but try to use tags already used by other recipes.
+Remember to add tags to your recipe, but try to use tags already used by other recipes. You can add an emoji to a tag you create in the styles file.
 
-If your recipe contains no meat or dairy, include the `fasting` tag.
-If it includes dairy but no milk, include the `cheesefare` tag.
+Tags for dietary restrictions are appreciated.
 
 ### Images
 
@@ -57,7 +53,7 @@ Each recipe can have a title image at the top and perhaps several instructional
 images if necessary.
 
 Do not add stock images you found on the internet. Take a good picture yourself
-of the actual dish created. If you make an existing recipe, you may add an image you made yourself.
+of the dish created. If you make an existing recipe, you may add an image you made yourself.
 
 Images should be in `.webp` format and with as small file size as possible. If
 you submit an image for say, `chicken-parmesan.md`, it should be added as
@@ -67,7 +63,14 @@ If you would like to add additional directional images,
 they should be numbered with two digits like: `submissions/pictures/chicken-parmesan-01.webp`, etc.
 
 In the recipe itself, leave out `submissions` and start the link with a slash,
-i.e. `/pictures/...`.
+i.e. `/pictures/chicken-parmesan.md`.
+
+### Authorship
+
+You may include a yaml file with your personal links/donation addresses in
+`submissions/authors/your-name.yaml`. See the example for acceptable fields or mine as a
+model. You can include: `website`, `donate` (general donation link), `email` or
+crypto addresses as `btc`, `xmr` and `eth`.
 
 ## License
 
