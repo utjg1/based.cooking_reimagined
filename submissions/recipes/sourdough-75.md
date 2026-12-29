@@ -37,7 +37,7 @@ If you are new to baking bread, please start at Bread Basics. Otherwise, feel fr
     4. Repeat stretch and fold (aka the last 3 steps) 6 times
     5. Should take approximately 3½ to 4 hours
 4. Let dough double in size.
-5. On a flouered surface, spread out and pat down dough. Stretch, stitch, and shape dough.
+5. On a floured surface, spread out and pat down dough. Stretch, stitch, and shape dough.
 6. Let proof in bread basket until doubled in size.
 7. Pre-heat oven to 550℉ with dutch oven already inside.
 8. Score bread, place in hot dutch oven with lid on, and return dutch oven to oven, dropping temp to 450℉. Bake 30 min.

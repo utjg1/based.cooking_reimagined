@@ -2,7 +2,9 @@
 title: Dish Title
 tags: ['beef', 'soup', 'german']
 date: 2022-02-20
+lastmod: 2022-03-15
 author: "Your Name"
+contributors: ["Another Name", "Someone Else"]
 ---
 
 If necessary, provide a very brief description of the dish in one or two sentences.
