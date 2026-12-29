@@ -18,7 +18,7 @@
 {{ if .Site.Menus.main }}{{ partial "nav.html" . }}{{ end -}}
 <main>
 <header>
-<h1 id="tag_{{ replaceRE "(\\s)" "-" .Title }}">{{ block "title" . }}{{ end }}</h1>
+<h1 id="tag_{{ replaceRE "(\\s)" "-" .Title | lower }}">{{ block "title" . }}{{ end }}</h1>
 	{{- with .Param "subtitle" }}
 	<h2>{{ . }}</h2>
 	{{- end }}

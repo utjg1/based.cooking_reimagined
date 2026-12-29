@@ -1,27 +1,4 @@
 {{ define "title" }}{{ .Title }}{{ end }}
 {{ define "main" }}
-<p class="recipe-nav">
-  Sort by:
-  <button data-sort="title" aria-pressed="true">A–Z</button>
-  <button data-sort="updated" aria-pressed="false">Recently updated</button>
-</p>
-<ul id="all-recipes">
-{{ range .Site.RegularPages.ByTitle }}
-<li data-title="{{ .Title }}" data-updated="{{ .Lastmod.Format "2006-01-02" }}"><a href="{{ .RelPermalink }}">{{ .Title }}</a> <small>{{ .Lastmod.Format "2006 Jan 02" }}</small></li>
-{{ end }}
-</ul>
-<script>
-const list = document.getElementById("all-recipes");
-const compare = {
-  title: (a, b) => a.dataset.title.localeCompare(b.dataset.title),
-  updated: (a, b) => b.dataset.updated.localeCompare(a.dataset.updated),
-};
-const buttons = document.querySelectorAll("[data-sort]");
-for (const button of buttons) {
-  button.addEventListener("click", () => {
-    list.append(...[...list.children].sort(compare[button.dataset.sort]));
-    for (const b of buttons) b.setAttribute("aria-pressed", b === button);
-  });
-}
-</script>
+{{ partial "recipe-list.html" .Site.RegularPages }}
 {{ end }}

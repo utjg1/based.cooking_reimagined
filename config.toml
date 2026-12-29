@@ -8,6 +8,7 @@ theme = 'lugo'
   stylesheet = "/style.css"
   indexarticles = 50
   taglist = true
+  relatedtext = "Tags"
 
 [markup]
   [markup.goldmark]
