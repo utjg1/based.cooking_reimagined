@@ -20,24 +20,23 @@ This site is built with Hugo, using [Luke Smith's Lugo theme](https://github.com
   or so.
 - Fix errors in recipes or add minor improvements.
 
-## Rules for submission
+## Submission Guide
+
+### General Rules
 
 - Model submission files after [example.md](example.md). Put them in `submissions/recipes/`.
 - File names should be the name of the dish with words separated by hyphens
   (`-`). Not underscores, and definitely not spaces.
 - Have the recipe submitted be one you have made yourself at least once.
-- Recipe should not be gimmicky, that is, not one of those recipes made for posting
-  on social media and not for eating.
-- Don't include salt and pepper and other ubiquitous things in the ingredients
-  list if they do not need to be mentioned.
+- The recipe you are submitting should be one you feel is of quality. Simple recipes are fine as long as you believe it is a good recipe.
+- Recipe should not be gimmicky, that is, not one of those recipes designed for posting
+  on social media exclusively and not for eating.
+- You do not need to include amounts for ingredients if you believe it is not important.
 - Don't include an image unless you took it yourself. Please put in a small
   amount of effort for lighting, plating, and other presentation necessities
-  to make the dish look appealing.
-- Please no recipes copied from or written directly by AI. I do not mind if you
-  use AI to help you create pull requests, or process your files, or even if an AI was
-  the original creator of the recipe you are submitting. All I care is that you
-  wrote the words in the recipe with your own two hands.
-- The recipe you are submitting should be one you feel is of quality. Simple recipes are fine as long as you believe it is a good recipe.
+  to make the dish visible, understandable, and maybe even appealing.
+- Try not to plagarize existing recipes. I know there are only so many ways to skin a cat, but don't copy and paste recipes and directions you found elsewhere. All I care is that you
+  thought about what you are writing and typed the words with your own two hands.
 
 ### Tags
 
@@ -47,7 +46,7 @@ Tags for dietary restrictions are appreciated.
 
 ### Images
 
-Images are stored in `submissions/pictures/`.
+Images are optional and stored in `submissions/pictures/`.
 
 Each recipe can have a title image at the top and perhaps several instructional
 images if necessary.
@@ -67,10 +66,16 @@ i.e. `/pictures/chicken-parmesan.md`.
 
 ### Authorship
 
-You may include a yaml file with your personal links/donation addresses in
+Author files are optional. You may include a yaml file with your personal links/donation addresses in
 `submissions/authors/your-name.yaml`. See the example for acceptable fields or mine as a
 model. You can include: `website`, `donate` (general donation link), `email` or
 crypto addresses as `btc`, `xmr` and `eth`.
+
+If you decide to not make an author file, you still need to add an author name that does not exist in the authors folder.
+
+### Submitting Your Files
+
+
 
 ## License
 
