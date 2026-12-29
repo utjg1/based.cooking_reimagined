@@ -7,6 +7,8 @@ author: "utjg"
 
 Basic recipe for Beefsauce and Pasta. Pasta type is up for preference.
 
+![Beefsauce and Pasta](/pictures/beefsauce-and-pasta.webp)
+
 Based on the way I cook it to get rid of ingredients. Feel free to adjust ingredients if you prefer a different pasta to sauce ratio or don't like mushrooms.
 
 - ⏲️ Prep time: 10 min
