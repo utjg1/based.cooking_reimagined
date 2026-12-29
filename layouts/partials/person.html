@@ -1,8 +1,0 @@
-{{ $person := index hugo.Data.authors .id | default (dict "name" .id) }}
-<div>
-  {{ with $person.website }}<a href="{{ . }}">{{ $person.name }}</a>{{ else }}{{ $person.name }}{{ end }} {{ .note }}
-  {{ with $person.donate }}<small><a href="{{ . }}">Donate/Tip</a></small>{{ end }}
-  {{ with $person.xmr }}<small>Monero: <code>{{ . }}</code></small>{{ end }}
-  {{ with $person.btc }}<small>Bitcoin: <code>{{ . }}</code></small>{{ end }}
-  {{ with $person.eth }}<small>Ether: <code>{{ . }}</code></small>{{ end }}
-</div>
