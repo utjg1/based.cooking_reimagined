@@ -4,7 +4,7 @@ title = 'Based Cooking Reimagined'
 
 [params]
   favicon = "/favicon.svg"
-  indexarticles = 50
+  indexarticles = 12
   taglist = true
   relatedtext = "Tags"
   authorsinlist = true
