@@ -18,7 +18,7 @@
 {{ if .Site.Menus.main }}{{ partial "nav.html" . }}{{ end -}}
 <main>
 <header>
-<h1 id="tag_{{ replaceRE "(\\s)" "-" .Title | lower }}">{{ block "title" . }}{{ end }}</h1>
+<h1>{{ if eq .Kind "term" }}{{ partial "tag-emoji.html" .Title }}{{ end }}{{ block "title" . }}{{ end }}</h1>
 	{{- with .Param "subtitle" }}
 	<h2>{{ . }}</h2>
 	{{- end }}

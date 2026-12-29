@@ -34,3 +34,6 @@ title = 'Based Cooking Reimagined'
 [[module.mounts]]
   source = "site/layouts"
   target = "layouts"
+[[module.mounts]]
+  source = "submissions/tags.yaml"
+  target = "data/tags.yaml"

@@ -40,7 +40,7 @@ This site is built with Hugo, using [Luke Smith's Lugo theme](https://github.com
 
 ### Tags
 
-Remember to add tags to your recipe, but try to use [tags already used by other recipes](https://based-cooking-reimagined.utjg1.workers.dev/tags/). You can add an emoji to a tag you create in the [styles file](site/static/style.css) if you wish.
+Remember to add tags to your recipe, but try to use [tags already used by other recipes](https://based-cooking-reimagined.utjg1.workers.dev/tags/). You can add an emoji to a tag you create in the [tags file](submissions/tags.yaml) if you wish.
 
 Tags for dietary restrictions are appreciated.
 
