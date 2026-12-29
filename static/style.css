@@ -77,6 +77,7 @@ a:hover {
 }
 
 h1 {
+	margin-bottom: 0 ;
 	color: var(--text) ;
 	border-color: var(--line) ;
 	border-style: solid ;
@@ -94,7 +95,7 @@ footer {
 	border-color: var(--line) ;
 	border-style: solid ;
 	border-width: 2px 0px 0px 0px ;
-	padding: 1em ;
+	padding: 0 1em 1em ;
 }
 
 img {
@@ -223,6 +224,32 @@ button#clear-search:hover {
 	margin: auto ;
 }
 
+
+.js-only { display: none ; }
+
+.recipe-nav {
+	margin: 1em 0 ;
+	display: flex ;
+	flex-wrap: wrap ;
+	justify-content: center ;
+	gap: .2em .5em ;
+}
+
+[data-sort] {
+	background: var(--dusk) ;
+	color: var(--text) ;
+	border: 1px solid var(--line) ;
+	border-radius: 5px ;
+	padding: .3em .5em ;
+	cursor: pointer ;
+}
+
+[data-sort][aria-pressed="true"] {
+	background: var(--field) ;
+	border-color: var(--link) ;
+}
+
+/* All emojis for tags */
 #tag_alcohol:before { content: "🍸" ;}
 #tag_american:before { content: "🇺🇸" ; }
 #tag_apple:before { content: "🍎" ; }
@@ -318,5 +345,3 @@ button#clear-search:hover {
 #tag_ukrainian:before { content: "🇺🇦" ; }
 #tag_vietnamese:before { content: "🇻🇳" ; }
 #tag_wine:before { content: "🍷" ; }
-
-.js-only { display: none ; }

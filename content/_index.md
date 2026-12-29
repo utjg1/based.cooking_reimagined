@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 This is a website that is a version of [based.cooking](https://based.cooking/) which consists of
 recipes me and other people around me have made and want to share.
-I always admired the way the orignal was formatted but I wanted to be able to vet the
+I always admired the way the original was formatted but I wanted to be able to vet the
 recipes. There have also been times where very few updates or pull requests were merged to the website
 and I wanted more control over the approval process.
 
