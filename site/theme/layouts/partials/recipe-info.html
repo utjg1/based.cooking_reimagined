@@ -1,0 +1,4 @@
+<p class="recipe-info">
+  Created by {{ with index hugo.Data.authors .Params.author }}{{ .name }}{{ else }}{{ .Params.author }}{{ end }}  on {{ .Date.Format "2006 Jan 02" }}
+  &middot; Last modified {{ .Lastmod.Format "2006 Jan 02" }}
+</p>

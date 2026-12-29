@@ -1,0 +1,11 @@
+<p class="recipe-nav">
+  Sort by:
+  <button data-sort="title" aria-pressed="true">A–Z</button>
+  <button data-sort="updated" aria-pressed="false">Recently updated</button>
+</p>
+<ul id="all-recipes">
+{{ range .ByTitle }}
+<li data-title="{{ .Title }}" data-updated="{{ .Lastmod.Format "2006-01-02" }}"><a href="{{ .RelPermalink }}">{{ .Title }}</a> <small>{{ .Lastmod.Format "2006 Jan 02" }}</small></li>
+{{ end }}
+</ul>
+<script src="/js/sort.js"></script>
