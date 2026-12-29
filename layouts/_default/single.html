@@ -1,3 +1,7 @@
-{{ define "title" -}}
+{{ define "title" }}
 {{ .Title }}
-{{- end }}
+{{ end }}
+{{ define "main" }}
+{{ .Content }}
+{{ partial "contributor.html" . }}
+{{ end }}

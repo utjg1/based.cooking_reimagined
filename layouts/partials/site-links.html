@@ -1,0 +1,5 @@
+<nav class="recipe-nav">
+  {{ if not .IsHome }}<a href="/">🏠 Home</a>{{ end }}
+  {{ if ne .RelPermalink "/all-recipes/" }}<a href="/all-recipes/">📖 All Recipes</a>{{ end }}
+  <a href="/random/">🎲 Random Recipe</a>
+</nav>

@@ -1,0 +1,11 @@
+{{ if .IsPage }}
+<h2>Contributors</h2>
+<div class="contributors">
+  {{ partial "person.html" (dict "id" .Params.author) }}
+</div>
+{{ with .Params.contributors }}
+<div class="contributors">
+  {{ range . }}{{ partial "person.html" (dict "id" .) }}{{ end }}
+</div>
+{{ end }}
+{{ end }}
