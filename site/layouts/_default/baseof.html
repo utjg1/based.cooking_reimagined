@@ -29,7 +29,7 @@
 {{- .Content -}}
 {{ end -}}
 {{ if .Param "taglist" }}{{ partial "taglist.html" . }}{{ end -}}
-{{ if .IsPage }}{{ partial "recipe-info.html" . }}{{ end -}}
+{{ if .Params.author }}{{ partial "recipe-info.html" . }}{{ end -}}
 </article>
 </main>
 {{ block "footer" . -}}

@@ -127,6 +127,12 @@ code {
 	display: block ;
 }
 
+.author-list {
+	list-style: none ;
+	text-align: center ;
+	padding: 0 ;
+}
+
 .taglist {
 	text-align: center ;
 	margin-bottom: 0 ;

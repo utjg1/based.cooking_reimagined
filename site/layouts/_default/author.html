@@ -1,0 +1,34 @@
+{{ define "title" }}{{ .Title }}{{ end }}
+{{ define "main" }}
+{{ $person := index hugo.Data.authors .Params.id }}
+{{ if or $person.email $person.website }}
+<h2>Info</h2>
+<ul class="author-list">
+  {{ with $person.email }}<li>Email: <a href="mailto:{{ . }}">{{ . }}</a></li>{{ end }}
+  {{ with $person.website }}<li>Website: <a href="{{ . }}">{{ . }}</a></li>{{ end }}
+</ul>
+{{ end }}
+{{ if or $person.donate $person.btc $person.xmr $person.eth }}
+<h2>Support</h2>
+<ul class="author-list">
+  {{ with $person.donate }}<li>Donate/Tip: <a href="{{ . }}">{{ . }}</a></li>{{ end }}
+  {{ with $person.btc }}<li>Bitcoin: <code>{{ . }}</code></li>{{ end }}
+  {{ with $person.xmr }}<li>Monero: <code>{{ . }}</code></li>{{ end }}
+  {{ with $person.eth }}<li>Ether: <code>{{ . }}</code></li>{{ end }}
+</ul>
+{{ end }}
+{{ with where .Site.RegularPages "Params.author" .Params.id }}
+<h2>Authored</h2>
+<ul class="author-list">
+  {{ range .ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  {{ end }}
+</ul>
+{{ end }}
+{{ with where .Site.RegularPages "Params.contributors" "intersect" (slice .Params.id) }}
+<h2>Contributed</h2>
+<ul class="author-list">
+  {{ range .ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  {{ end }}
+</ul>
+{{ end }}
+{{ end }}
