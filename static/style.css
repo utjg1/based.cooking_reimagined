@@ -112,7 +112,7 @@ code {
 
 .taglist {
 	text-align: center ;
-	margin-bottom: 2em ;
+	margin-bottom: 0 ;
 	margin-top: 2em ;
 }
 
@@ -121,6 +121,13 @@ code {
 	font-size: 1.25em ;
 	font-weight: bold ;
 	line-height: 1.8 ;
+}
+
+.recipe-info {
+	color: var(--muted) ;
+	font-size: small ;
+	text-align: center ;
+	margin: 0 0 2em ;
 }
 
 @media (pointer: coarse) {
