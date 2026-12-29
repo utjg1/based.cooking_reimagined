@@ -110,6 +110,23 @@ code {
 	color: var(--code) ;
 }
 
+.contributors {
+	display: flex ;
+	flex-wrap: wrap ;
+	justify-content: center ;
+	gap: 1em 2em ;
+	margin: 1em 0 ;
+	text-align: center ;
+}
+
+.contributors div {
+	max-width: min(100%, 20em) ;
+}
+
+.contributors small {
+	display: block ;
+}
+
 .taglist {
 	text-align: center ;
 	margin-bottom: 0 ;
