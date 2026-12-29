@@ -1,0 +1,8 @@
+{{ define "title" }}{{ .Title | title }}{{ end }}
+{{ define "main" }}
+<ul id="choices">
+{{ range .Site.RegularPages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{ end }}
+</ul>
+<script src="/js/random.js"></script>
+{{ end }}

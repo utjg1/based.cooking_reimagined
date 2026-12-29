@@ -1,0 +1,8 @@
+{{ $person := index hugo.Data.authors .id | default (dict "name" .id) }}
+<div>
+  {{ .label }}
+  {{ with site.GetPage (printf "/authors/%s" .id) }}
+  <a href="{{ .RelPermalink }}">{{ $person.name }}</a>
+  {{ if or $person.donate $person.btc $person.xmr $person.eth }}<small><a href="{{ .RelPermalink }}">Donate/Tip</a></small>{{ end }}
+  {{ else }}{{ $person.name }}{{ end }}
+</div>

@@ -1,0 +1,287 @@
+:root {
+	--night: #060b14 ;      /* color of edges and bottom */
+	--dusk: #12233d ;       /* color between the fog and the edges */
+	--fog: #264a78 ;        /* color of glow in the middle */
+	--text: #e3e9f2 ;
+	--heading: #a3c3ee ;
+	--link: #8dbcff ;
+	--visited: #b6bbde ;
+	--hover: #ffffff ;
+	--code: #a5e0dc ;
+	--line: #4a6c9b ;
+	--field: #0b1628 ;      /* search box */
+	--muted: #93a9c9 ;
+	color-scheme: dark ;
+}
+
+html {
+	background: var(--night) ;
+}
+
+/* Aura in the middle */
+body::before {
+	content: "" ;
+	position: fixed ;
+	inset: 0 ;
+	z-index: -1 ;
+	background:
+		linear-gradient(transparent 55%, var(--night)),
+		radial-gradient(ellipse 60% 75% at 50% 35%, var(--fog), var(--dusk) 60%, var(--night)) ;
+}
+
+body {
+	color: var(--text) ;
+	max-width: 850px ;
+	margin: auto ;
+	padding: 0 16px ;
+	margin-bottom: 4em ;
+	scrollbar-color: var(--line) var(--night) ;
+	font-family: sans-serif ;
+}
+
+::-webkit-scrollbar {
+	width: .66vw;
+	background-color: var(--night) ;
+}
+::-webkit-scrollbar-thumb {
+	background-color: var(--line) ;
+	border-radius: 5px;
+}
+
+a {
+	color: var(--link) ;
+	text-decoration: none ;
+}
+
+#tagcloud {
+	list-style: none ;
+	text-align: center ;
+	padding: 0 ;
+}
+
+#tagcloud li {
+	display: inline-block ;
+}
+
+#tagcloud a {
+	margin: .1em .25em ;
+}
+
+a:visited {
+	color: var(--visited) ;
+}
+
+a:hover {
+	color: var(--hover) ;
+	text-decoration: underline;
+}
+
+h1 {
+	margin-bottom: 0 ;
+	color: var(--text) ;
+	border-color: var(--line) ;
+	border-style: solid ;
+	border-width: 0px 0px 2px 0px ;
+	text-align: center ;
+}
+
+h2 {
+	color: var(--heading) ;
+	text-align: center ;
+}
+
+footer {
+	text-align: center ;
+	border-color: var(--line) ;
+	border-style: solid ;
+	border-width: 2px 0px 0px 0px ;
+	padding: 0 1em 1em ;
+}
+
+img {
+	max-width: 90% ;
+	max-height: 400px ;
+	margin: auto ;
+	display: block ;
+}
+
+code {
+	overflow-wrap: break-word ;
+	color: var(--code) ;
+}
+
+.contributors {
+	display: flex ;
+	flex-wrap: wrap ;
+	justify-content: center ;
+	gap: 1em 2em ;
+	margin: 1em 0 ;
+	text-align: center ;
+}
+
+.contributors div {
+	max-width: min(100%, 20em) ;
+}
+
+.contributors small {
+	display: block ;
+}
+
+.author-list {
+	list-style: none ;
+	text-align: center ;
+	padding: 0 ;
+}
+
+.taglist {
+	text-align: center ;
+	margin-bottom: 0 ;
+	margin-top: 2em ;
+}
+
+.taglist::first-line {
+	color: var(--heading) ;
+	font-size: 1.25em ;
+	font-weight: bold ;
+	line-height: 1.8 ;
+}
+
+.recipe-info {
+	color: var(--muted) ;
+	font-size: small ;
+	text-align: center ;
+	margin: 0 0 2em ;
+}
+
+@media (pointer: coarse) {
+	li > a {
+	    display: inline-block;
+		padding: 0.2em 0;
+	}
+}
+
+@media print {
+	a[href] {
+		text-decoration: none ;
+		color: black ;
+	}
+
+	footer,.taglist { display: none ; }
+
+	body {
+		margin: 0;
+		color: black ;
+	}
+
+	h1, h2 { color: black ; }
+
+	html { background: white ; }
+
+	body::before { display: none ; }
+
+
+}
+
+.older-article {
+	display: none ;
+}
+
+.hidden {
+	display: none !important ;
+}
+
+#artlist {
+	font-size: large ;
+}
+
+#artlist li {
+	padding: .25em ;
+}
+
+@media (min-width: 55em) {
+	#artlist { column-count: 2 ;}
+}
+
+@media (min-width: 100em) {
+	#artlist { column-count: 3 ;}
+}
+
+
+input#search {
+  all: unset;
+  background: var(--field);
+  color: var(--text);
+  border: 1px solid var(--line);
+  box-sizing: border-box;
+  padding: 0.7rem 1rem;
+  border-radius: 5px;
+  width: 100%;
+}
+
+input#search::placeholder {
+  color: var(--muted);
+}
+input#search:focus {
+  border-color: var(--link);
+}
+
+.search {
+  width: 400px;
+  max-width: 85vw;
+  position: relative;
+  margin: 0.5rem auto 1.2rem;
+  display: flex;
+}
+
+button#clear-search {
+  all: unset;
+  position: absolute;
+  right: 4px;
+  top: 5px;
+  height: 30px;
+  width: 30px;
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 180ms ease-in-out;
+}
+button#clear-search:hover {
+  color: var(--hover);
+}
+
+
+.matched-recipe {
+	font-size: x-large ;
+	display: list-item !important ;
+}
+
+.list-searched {
+	column-count: 1 !important ;
+	list-style: decimal ;
+	max-width: 600px ;
+	margin: auto ;
+}
+
+
+.js-only { display: none ; }
+
+.recipe-nav {
+	margin: 1em 0 ;
+	display: flex ;
+	flex-wrap: wrap ;
+	justify-content: center ;
+	gap: .2em .5em ;
+}
+
+[data-sort] {
+	background: var(--dusk) ;
+	color: var(--text) ;
+	border: 1px solid var(--line) ;
+	border-radius: 5px ;
+	padding: .3em .5em ;
+	cursor: pointer ;
+}
+
+[data-sort][aria-pressed="true"] {
+	background: var(--field) ;
+	border-color: var(--link) ;
+}

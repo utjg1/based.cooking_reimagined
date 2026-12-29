@@ -1,21 +1,23 @@
-baseURL = 'https://based.cooking_reimagined/'
+baseURL = 'https://based-cooking-reimagined.utjg1.workers.dev/'
 locale = 'en-us'
 title = 'Based Cooking Reimagined'
-theme = 'lugo'
 
 [params]
   favicon = "/favicon.svg"
-  indexarticles = 50
+  indexarticles = 12
   taglist = true
   relatedtext = "Tags"
+  authorsinlist = true
+  nextprev = true
+  showrss = true
 
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
-      unsafe = true
+      unsafe = false
 
 [[module.mounts]]
-  source = "content"
+  source = "site/content"
   target = "content"
 [[module.mounts]]
   source = "submissions/recipes"
@@ -24,8 +26,14 @@ theme = 'lugo'
   source = "submissions/authors"
   target = "data/authors"
 [[module.mounts]]
-  source = "static"
+  source = "site/static"
   target = "static"
 [[module.mounts]]
   source = "submissions/pictures"
   target = "static/pictures"
+[[module.mounts]]
+  source = "site/layouts"
+  target = "layouts"
+[[module.mounts]]
+  source = "submissions/tags.yaml"
+  target = "data/tags.yaml"
