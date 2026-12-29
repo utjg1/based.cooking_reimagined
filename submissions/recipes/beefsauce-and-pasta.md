@@ -2,6 +2,7 @@
 title: Beefsauce and Pasta
 tags: ['beef', 'pasta', 'tomato', 'mushrooms', 'onions', 'supper', 'quick', 'basic']
 date: 2026-12-27
+lastmod: 2026-12-28
 author: "utjg"
 ---
 
