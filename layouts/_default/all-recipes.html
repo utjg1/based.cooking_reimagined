@@ -1,4 +1,4 @@
-{{ define "title" }}{{ .Title }}{{ end }}
+{{ define "title" }}{{ .Title | title }}{{ end }}
 {{ define "main" }}
 {{ partial "recipe-list.html" .Site.RegularPages }}
 {{ end }}
