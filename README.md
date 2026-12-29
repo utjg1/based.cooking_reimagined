@@ -8,7 +8,7 @@ There are no ads, trackers or cookies (unless recipes thereof).
 This is a fork of the original [https://based.cooking](https://based.cooking) except with new management and a slightly different goal of being more personal to me, utjg.
 The original repo can be found [here](https://github.com/lukesmithxyz/based.cooking).
 
-According to the original repo, this site is compiled and organized with Hugo, using [this very simple theme](https://github.com/lukesmithxyz/lugo).
+This site is built with Hugo, using [my fork](https://github.com/utjg1/lugo_reimagined) of [Luke Smith's Lugo theme](https://github.com/lukesmithxyz/lugo). The theme is a submodule of this repo, so if you are planning on running a server of this, you will need to make sure you grab the submodules. If you are just contributing recipes, don't worry about this.
 
 ## Ways to contribute
 
