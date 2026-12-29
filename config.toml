@@ -1,4 +1,4 @@
-baseURL = 'https://based.cooking_reimagined/'
+baseURL = 'https://based-cooking-reimagined.utjg1.workers.dev/'
 locale = 'en-us'
 title = 'Based Cooking Reimagined'
 theme = 'lugo'

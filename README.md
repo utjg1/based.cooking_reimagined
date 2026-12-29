@@ -1,6 +1,6 @@
 # Based Cooking Website Reimagined
 
-[https://based.cooking_reimagined](https://based.cooking_reimagined)
+[https://based-cooking-reimagined.utjg1.workers.dev](https://based-cooking-reimagined.utjg1.workers.dev)
 
 This is a simple cooking website where users can submit recipes.
 There are no ads, trackers or cookies (unless recipes thereof).
