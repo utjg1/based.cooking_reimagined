@@ -1,10 +1,11 @@
 
+{{/* build: Don't show in lists, do write a page */}}
 {{ range $id, $person := hugo.Data.authors }}
   {{ $.AddPage (dict
     "path" $id
     "title" $person.name
     "layout" "author"
     "params" (dict "id" $id)
-    "build" (dict "list" "never" "render" "always") {{/* Don't show in lists, do write a page */}}
+    "build" (dict "list" "never" "render" "always")
   ) }}
 {{ end }}

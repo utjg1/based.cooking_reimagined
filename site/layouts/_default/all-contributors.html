@@ -1,0 +1,28 @@
+{{ define "title" }}{{ .Title }}{{ end }}
+{{ define "main" }}
+{{ $recipes := .Site.RegularPages }}
+{{ $ids := slice }}
+{{ range $recipes }}
+  {{ $ids = $ids | append .Params.author }}
+  {{ range .Params.contributors }}{{ $ids = $ids | append . }}{{ end }}
+{{ end }}
+{{ $people := slice }}
+{{ range uniq $ids }}
+  {{ $person := index hugo.Data.authors . | default (dict "name" .) }}
+  {{ $authored := len (where $recipes "Params.author" .) }}
+  {{ $contributed := len (where $recipes "Params.contributors" "intersect" (slice .)) }}
+  {{ $people = $people | append (dict "id" . "name" $person.name "sortname" (lower $person.name) "authored" $authored "contributed" $contributed) }}
+{{ end }}
+<p class="recipe-nav">
+  Sort by:
+  <button data-sort="title" aria-pressed="true">A–Z</button>
+  <button data-sort="authored" aria-pressed="false">Authored</button>
+  <button data-sort="contributed" aria-pressed="false">Contributed</button>
+</p>
+<ul id="sort-list">
+{{ range $person := sort $people "sortname" }}
+<li data-title="{{ .name }}" data-authored="{{ .authored }}" data-contributed="{{ .contributed }}">{{ with site.GetPage (printf "/authors/%s" .id) }}<a href="{{ .RelPermalink }}">{{ $person.name }}</a>{{ else }}{{ .name }}{{ end }} <small>Authored: {{ .authored }} &middot; Contributed: {{ .contributed }}</small></li>
+{{ end }}
+</ul>
+<script src="/js/sort.js"></script>
+{{ end }}

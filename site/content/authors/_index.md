@@ -1,6 +1,4 @@
 ---
-title: "Authors"
-build:
-  render: never
-  list: never
+title: "All Contributors"
+layout: all-contributors
 ---
